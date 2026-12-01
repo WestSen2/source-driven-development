@@ -1,0 +1,16 @@
+{
+  "displayName": "官方文档驱动开发",
+  "shortDescription": "让框架代码与对应版本的官方文档保持一致",
+  "longDescription": "检测框架和库的实际版本，检索当前官方文档，按照已验证的模式实现并引用依据，同时明确标记无法验证的 API。使用 Kimi 搜索、网页获取和原生引用功能。",
+  "developerName": "Addy Osmani；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "根据仓库中检测到的版本，使用与之匹配的官方文档实现这个框架功能。",
+    "对照当前官方来源验证这些 API 的选择，并标记所有无法确认的内容。"
+  ],
+  "skillOverrides": {
+    "source-driven-development": {
+      "displayName": "官方文档驱动开发",
+      "description": "让框架代码与对应版本的官方文档保持一致"
+    }
+  }
+}

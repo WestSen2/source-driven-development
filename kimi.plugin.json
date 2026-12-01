@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "source-driven-development",
+  "version": "0.1.0",
+  "description": "Implement framework-specific code from detected versions and current official documentation, with explicit verification of APIs.",
+  "keywords": [
+    "official documentation",
+    "framework versions",
+    "API verification",
+    "implementation",
+    "source driven"
+  ],
+  "author": "Addy Osmani; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Source-Driven Development",
+    "shortDescription": "Ground framework code in version-matched official documentation",
+    "longDescription": "Detect exact framework and library versions, retrieve current official documentation, implement documented patterns, cite decisions, and explicitly flag APIs that could not be verified. Use Kimi search, URL retrieval, and native citations.",
+    "developerName": "Addy Osmani; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/addyosmani/agent-skills/tree/main/skills/source-driven-development",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Implement this framework feature using documentation that matches the versions in my repository.",
+      "Verify these API choices against current official sources and flag anything you cannot confirm."
+    ],
+    "skillOverrides": {
+      "source-driven-development": {
+        "displayName": "Source-Driven Development",
+        "description": "Ground framework code in version-matched official documentation"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
